@@ -21,7 +21,7 @@ buildscript {
                 'org.apache.commons:commons-lang3:3.16.0':'3.18.0',
                 // Confirmed in expanded plugin SBOM, run 45510192667.
                 'org.jdom:jdom2:2.0.6':'2.0.6.1',
-                'org.bitbucket.b_c:jose4j:0.9.5':'0.9.7',
+                'org.bitbucket.b_c:jose4j:0.9.7':'0.9.7',
                 'com.fasterxml.jackson:jackson-bom:2.22.2':'2.22.4',
                 'com.fasterxml.jackson.core:jackson-core:2.22.2':'2.22.4',
                 'com.fasterxml.jackson.core:jackson-databind:2.22.2':'2.22.4',
