@@ -139,7 +139,7 @@ jobs:
           python3 scripts/verify-sbom-scopes.py SBOM.cdx.json SBOM.build.cdx.json
           python3 -m unittest discover -s tools -p 'test_plugin_classpath_sbom.py' -v
       - name: Report build-tool vulnerabilities without hiding them
-        uses: anchore/scan-action@e1165082ffb1fe366ebaf02d8526e7c4989ea9d2 # v7
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           sbom: SBOM.build.cdx.json
           fail-build: true
@@ -149,7 +149,7 @@ jobs:
       # Critical and high findings in dependencies shipped in the Android app
       # MUST block publication. Build tooling is reported separately above.
       - name: Scan known vulnerabilities in release SBOM
-        uses: anchore/scan-action@e1165082ffb1fe366ebaf02d8526e7c4989ea9d2 # v7
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           sbom: SBOM.cdx.json
           fail-build: true
