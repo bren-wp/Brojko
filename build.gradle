@@ -12,7 +12,7 @@ buildscript {
             def upgrades = [
                 'org.bouncycastle:bcprov-jdk18on:1.80.2':'1.85',
                 'org.bouncycastle:bcpkix-jdk18on:1.80.2':'1.85',
-                'org.bouncycastle:bcutil-jdk18on:1.80.2':'1.85',
+                'org.bouncycastle:bcutil-jdk18on:1.87':'1.85',
                 'com.google.guava:guava:33.3.1-jre':'33.7.2-jre',
                 'com.google.guava:guava:33.4.0-jre':'33.7.2-jre',
                 'com.google.guava:guava:33.7.1-jre':'33.7.2-jre',
