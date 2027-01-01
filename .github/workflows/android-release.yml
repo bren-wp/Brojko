@@ -264,7 +264,7 @@ jobs:
             marketing-screenshots/*.png
       - name: Publish signed GitHub release
         if: steps.signing.outputs.enabled == 'true'
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           fail_on_unmatched_files: true
           prerelease: false
@@ -287,7 +287,7 @@ jobs:
             marketing-screenshots/*.png
       - name: Publish unsigned GitHub preview release
         if: steps.signing.outputs.enabled == 'false'
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           tag_name: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || format('v1.12.{0}', github.run_number) }}
           name: Brojko ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || format('v1.12.{0}', github.run_number) }} — unsigned preview
